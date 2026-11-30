@@ -62,16 +62,6 @@ philosophy:
 
 <img src="https://skillicons.dev/icons?i=java,spring,py,ts,react,nodejs,mysql,git,linux,idea,vscode&theme=light" />
 
-</div>
-
-
-# <img src="https://media.tenor.com/QWemspX4xQgAAAAi/cat-eating-chips.gif" width="45"> GITHUB ANALYTICS
-
- <div align="center">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Calopsyto&theme=transparent&card_width=900)](https://git.io/streak-stats)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Calopsyto&theme=github-compact&hide_border=true)
-
 </div> 
 
 # <img src="https://media.tenor.com/dHk-LfzHrtwAAAAi/linux-computer.gif" width="30"> VISITOR COUNTER
