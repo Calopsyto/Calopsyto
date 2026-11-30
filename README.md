@@ -4,6 +4,12 @@
   />
 </p>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=007FFF&center=true&vCenter=true&width=850&lines=Building+robust+backend+systems...;High+performance+APIs+and+architectures;Java+%7C+Spring+Boot+%7C+Python;Clean+Code+%E2%80%A2+Scalable+Systems+%E2%80%A2+Modern+Development" />
+
+</div>
+
 # <img src="https://media1.tenor.com/m/ENvWZAC1oqsAAAAC/cat-tongue.gif" width="45"> SYSTEM INTERFACE
 
 <table align="center">
