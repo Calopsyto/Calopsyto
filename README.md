@@ -58,13 +58,6 @@ philosophy:
 
 </div> 
 
-# <img src="https://media.tenor.com/dHk-LfzHrtwAAAAi/linux-computer.gif" width="30"> VISITOR COUNTER
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Calopsyto&style=for-the-badge&color=007FFF"/>
-
-</div>
 
 <div align="center">
 
